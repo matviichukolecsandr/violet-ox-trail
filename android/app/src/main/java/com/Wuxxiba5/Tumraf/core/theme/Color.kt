@@ -1,0 +1,26 @@
+package com.Wuxxiba5.Tumraf.core.theme
+
+import androidx.compose.ui.graphics.Color
+
+val InkDeep = Color(0xFF111114)
+val DuskMid = Color(0xFF140F1E)
+val DuskBottom = Color(0xFF0C0A12)
+val SurfaceOne = Color(0xFF18181C)
+val SurfaceTwo = Color(0xFF1F1F24)
+val SurfaceThree = Color(0xFF252530)
+val SurfaceSunken = Color(0xFF17151C)
+val TileDim = Color(0xFF141218)
+val TileOpen = Color(0xFF23212C)
+val PastureBand = Color(0xFF16141C)
+val VioletPrimary = Color(0xFF6C5CE7)
+val VioletMid = Color(0xFF8E7BFF)
+val VioletLight = Color(0xFFA29BFE)
+val FortuneGold = Color(0xFFE6B94F)
+val JadeOpen = Color(0xFF5FD3A6)
+val DangerHeld = Color(0xFFFF5C7A)
+val BellVermilion = Color(0xFFF2746B)
+val TextPrimary = Color(0xFFF4F3F8)
+val TextSecondary = Color(0xFFA8A5B8)
+val TextMuted = Color(0xFF6E6B80)
+val TextDisabled = Color(0xFF4A4756)
+val Hairline = Color(0xFF2A2730)

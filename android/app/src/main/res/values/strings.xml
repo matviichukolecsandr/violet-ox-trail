@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Violet Ox Trail</string>
+
+    <string name="title_line_one">VIOLET</string>
+    <string name="title_line_two">OX TRAIL</string>
+    <string name="splash_subtitle">THREE STAMPS OPEN THE NEXT GATE</string>
+    <string name="loading">LOADING</string>
+
+    <string name="menu_title">VIOLET OX TRAIL</string>
+    <string name="menu_tagline">PLAN THE TRAIL BEFORE THE OX WALKS IT</string>
+    <string name="play">PLAY</string>
+    <string name="rules">RULES</string>
+    <string name="settings">SETTINGS</string>
+    <string name="menu">MENU</string>
+    <string name="best_fortune">BEST FORTUNE</string>
+    <string name="trails_walked">TRAILS WALKED</string>
+    <string name="best_streak">BEST STREAK</string>
+    <string name="empty_no_trail">NO TRAIL WALKED YET</string>
+
+    <string name="target_pattern">TARGET PATTERN</string>
+    <string name="last_three_stamps">LAST THREE STAMPS</string>
+    <string name="hint_tap_gate">TAP A GATE, THEN PRESS GO</string>
+    <string name="moves_format">MOVES %1$d / %2$d</string>
+    <string name="charges">CHARGES</string>
+    <string name="multiplier_format">x%1$s</string>
+    <string name="pasture">PASTURE</string>
+    <string name="laying_the_trail">LAYING THE TRAIL</string>
+    <string name="go">GO</string>
+    <string name="rewind">REWIND</string>
+
+    <string name="verdict_idle">TAP A GATE TO SEE WHAT IT STAMPS</string>
+    <string name="verdict_too_far">TOO FAR - PICK A NEIGHBOURING GATE</string>
+    <string name="verdict_walked">THIS GATE IS ALREADY WALKED</string>
+    <string name="verdict_opens_format">GATE OPENS - ADDS %1$s</string>
+    <string name="verdict_needs_format">GATE HELD - NEEDS %1$s IN LAST THREE</string>
+    <string name="verdict_forbids_format">GATE HELD - NO %1$s IN LAST THREE</string>
+    <string name="verdict_pair_format">GATE HELD - NEEDS %1$s TWICE</string>
+    <string name="verdict_matches_target">THIS MATCHES THE TARGET PATTERN</string>
+    <string name="warn_losing_scent">THE OX IS LOSING THE SCENT</string>
+
+    <string name="result_win">TRAIL COMPLETE</string>
+    <string name="result_out_of_charges">THE HERD TURNED BACK</string>
+    <string name="result_out_of_moves">DUSK FELL ON THE TRAIL</string>
+    <string name="result_out_of_route">THE TRAIL RAN OUT</string>
+    <string name="result_win_detail">THE LAST THREE STAMPS MATCHED THE PATTERN</string>
+    <string name="result_charges_detail">THREE HELD GATES AND THE HERD WOULD WALK NO MORE</string>
+    <string name="result_moves_detail">THE MOVE BUDGET RAN OUT BEFORE THE PATTERN</string>
+    <string name="result_route_detail">NO GATE LEFT TO STEP THROUGH</string>
+    <string name="matched">MATCHED</string>
+    <string name="not_matched">NOT MATCHED</string>
+    <string name="fortune">FORTUNE</string>
+    <string name="moves_used">MOVES USED</string>
+    <string name="new_best_fortune">NEW BEST FORTUNE</string>
+    <string name="trail_seed_format">TRAIL SEED %1$d</string>
+    <string name="empty_no_fortune">NO FORTUNE GATHERED THIS TRAIL</string>
+    <string name="walk_again">WALK AGAIN</string>
+
+    <string name="trail_paused">TRAIL PAUSED</string>
+    <string name="pause_body_format">MOVES %1$d OF %2$d - FORTUNE %3$s</string>
+    <string name="resume">RESUME</string>
+    <string name="leave_the_trail">LEAVE THE TRAIL?</string>
+    <string name="leave_the_trail_body">THE OX WILL WALK BACK TO THE PASTURE AND THIS TRAIL IS LOST</string>
+    <string name="stay">STAY</string>
+
+    <string name="rules_title">TRAIL RULES</string>
+    <string name="rule_hoofprint_title">THE HOOFPRINT</string>
+    <string name="rule_hoofprint_body">Only the last three stamps count. A fourth stamp pushes the oldest one out.</string>
+    <string name="rule_gates_title">THE GATES</string>
+    <string name="rule_target_title">THE TARGET</string>
+    <string name="rule_target_body">Match the target pattern in order and the trail is complete. Order matters.</string>
+    <string name="rule_charges_title">CHARGES AND REWIND</string>
+    <string name="rule_charges_body">Forcing a held gate costs a charge. Three charges and the herd turns back. REWIND undoes one step, once per trail.</string>
+    <string name="lock_open">ALWAYS OPEN</string>
+    <string name="lock_requires">NEEDS SUN IN LAST THREE</string>
+    <string name="lock_forbids">NO MOON IN LAST THREE</string>
+    <string name="lock_twice">NEEDS LEAF TWICE</string>
+    <string name="lock_code_requires">R</string>
+    <string name="lock_code_forbids">N</string>
+    <string name="lock_code_twice">2</string>
+
+    <string name="setting_gate_preview">GATE PREVIEW</string>
+    <string name="setting_preview_on">PREVIEW ON - STANDARD FORTUNE</string>
+    <string name="setting_preview_off">PREVIEW OFF - FORTUNE x1.5</string>
+    <string name="setting_trail_length">TRAIL LENGTH</string>
+    <string name="setting_trail_length_detail">HOW MANY MOVES THE NEXT TRAIL ALLOWS</string>
+    <string name="length_short">SHORT 6</string>
+    <string name="length_standard">STANDARD 8</string>
+    <string name="length_long">LONG 10</string>
+    <string name="setting_high_contrast">HIGH-CONTRAST STAMPS</string>
+    <string name="setting_contrast_on">RINGED STAMPS WITH LETTER TAGS</string>
+    <string name="setting_contrast_off">PAINTED STAMPS ONLY</string>
+
+    <string name="stamp_sun">SUN</string>
+    <string name="stamp_moon">MOON</string>
+    <string name="stamp_leaf">LEAF</string>
+    <string name="stamp_bell">BELL</string>
+    <string name="stamp_tag_sun">S</string>
+    <string name="stamp_tag_moon">M</string>
+    <string name="stamp_tag_leaf">L</string>
+    <string name="stamp_tag_bell">B</string>
+
+    <string name="state_gate_open">Gate open for the current stamps</string>
+    <string name="state_gate_held">Gate held shut by its lock</string>
+    <string name="state_gate_far">Gate out of reach this turn</string>
+    <string name="state_gate_walked">Gate already walked</string>
+    <string name="state_charges_format">%1$d of %2$d charges left</string>
+
+    <string name="cd_logo">Violet ox emblem</string>
+    <string name="cd_ox">The violet ox on the trail</string>
+    <string name="cd_quit_trail">Leave the trail</string>
+    <string name="cd_pause">Pause the trail</string>
+    <string name="cd_stamp_format">%1$s stamp</string>
+</resources>
